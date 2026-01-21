@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Official Signal Channels</title>
+  <meta name="description" content="Join our official WhatsApp and Telegram channels for daily updates.">
+
+  <style>
+    :root{
+      --bg1:#060b1a;
+      --bg2:#0b1533;
+      --card:#0f1d44cc;
+      --text:#eaf1ff;
+      --muted:#a9b7e4;
+
+      --wa1:#25D366;
+      --wa2:#0ea44b;
+
+      --tg1:#229ED9;
+      --tg2:#1c7ed6;
+
+      --radius:18px;
+      --shadow:0 20px 60px rgba(0,0,0,.45);
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(700px 400px at 20% 10%, #1f2a52 0%, transparent 60%),
+        radial-gradient(700px 400px at 80% 20%, #1a6b6b 0%, transparent 55%),
+        linear-gradient(180deg,var(--bg1),var(--bg2));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+
+    .wrap{width:min(460px,100%)}
+    .card{
+      background:linear-gradient(180deg,#0f1d44cc,#0b1430cc);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:24px;
+      text-align:center;
+      border:1px solid rgba(255,255,255,.12);
+    }
+
+    h1{
+      margin:6px 0 10px;
+      font-size:26px;
+      font-weight:800;
+    }
+
+    p{
+      margin:0 0 22px;
+      color:var(--muted);
+      font-size:14.5px;
+      line-height:1.5;
+    }
+
+    .arrow{
+      font-size:26px;
+      margin-bottom:6px;
+      animation:bounce 1.3s infinite;
+    }
+
+    @keyframes bounce{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(10px)}
+    }
+
+    .btn{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      padding:16px;
+      border-radius:16px;
+      text-decoration:none;
+      color:#fff;
+      font-weight:800;
+      font-size:16px;
+      margin-bottom:18px;
+      box-shadow:0 10px 25px rgba(0,0,0,.35);
+      transition:.15s transform,.15s filter;
+    }
+
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .btn:active{transform:translateY(0)}
+
+    .whatsapp{
+      background:linear-gradient(135deg,var(--wa1),var(--wa2));
+    }
+
+    .telegram{
+      background:linear-gradient(135deg,var(--tg1),var(--tg2));
+    }
+
+    .note{
+      margin-top:14px;
+      font-size:12.5px;
+      color:#b7c6ff;
+      opacity:.85;
+    }
+
+    footer{
+      margin-top:16px;
+      font-size:12px;
+      color:#8ea2d9;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <section class="card">
+
+      <h1>Join Our Official Channels</h1>
+      <p>Tap a button below to receive daily updates directly on your preferred platform.</p>
+
+      <!-- WHATSAPP -->
+      <div class="arrow">👇</div>
+      <a class="btn whatsapp"
+         href="https://whatsapp.com/channel/0029Vb6mNeo11ulNEKqOsK3K"
+         target="_blank" rel="noopener">
+        Join WhatsApp Channel
+      </a>
+
+      <!-- TELEGRAM -->
+      <div class="arrow">👇</div>
+      <a class="btn telegram"
+         href="https://t.me/+Bj0h9P69PxhkNjBk"
+         target="_blank" rel="noopener">
+        Join Telegram Channel
+      </a>
+
+      <div class="note">
+        If a link doesn’t open inside an app, please open it in your browser.
+      </div>
+
+      <footer>© <span id="y"></span> Official Signals</footer>
+
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+  </html>
